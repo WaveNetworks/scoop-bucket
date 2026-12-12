@@ -1,12 +1,12 @@
 {
-    "version": "0.7.0",
+    "version": "0.7.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WaveNetworks/p3sig-keyserver/releases/download/v0.7.0/p3sig_0.7.0_windows_amd64.zip",
+            "url": "https://github.com/WaveNetworks/p3sig-keyserver/releases/download/v0.7.1/p3sig_0.7.1_windows_amd64.zip",
             "bin": [
                 "p3sig.exe"
             ],
-            "hash": "14f652c71b4d43a080c5e84e2d8c6f2e57d803a845e3545bf67318bf054deb88"
+            "hash": "9e9ee65828783d779640236ed81d546d5844e8e0292d67e6989ae18a4313656e"
         }
     },
     "homepage": "https://p3sig.com",
